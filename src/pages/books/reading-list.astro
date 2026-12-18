@@ -26,7 +26,7 @@ const readingList = books.filter((book) => !hasNote(book));
       <ol class="reading-list body-column">
         {
           readingList.map((book, index) => (
-            <li class="reading-list-item">
+            <li class="reading-list-item" id={`book-${book.id}`}>
               <span class="reading-list-index">{String(index + 1).padStart(3, "0")}</span>
               <span class="reading-list-title">{book.data.title}</span>
               <span class="reading-list-author">{book.data.author}</span>

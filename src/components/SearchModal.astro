@@ -1,0 +1,424 @@
+<dialog
+  class="search-dialog"
+  data-search-dialog
+  aria-labelledby="search-dialog-label"
+>
+  <div class="search-panel">
+    <div class="search-input-row">
+      <svg class="search-input-icon" aria-hidden="true" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="6.5"></circle>
+        <path d="M16 16l4.5 4.5"></path>
+      </svg>
+      <label class="visually-hidden" id="search-dialog-label" for="site-search-input">
+        Search writings, books, and topics
+      </label>
+      <input
+        id="site-search-input"
+        class="search-input"
+        type="search"
+        placeholder="Search writings, books, topics…"
+        autocomplete="off"
+        spellcheck="false"
+        role="combobox"
+        aria-expanded="true"
+        aria-controls="search-results-list"
+        aria-autocomplete="list"
+        data-search-input
+      />
+      <button
+        type="button"
+        class="search-close"
+        aria-label="Close search"
+        data-search-close
+      >
+        Esc
+      </button>
+    </div>
+
+    <div class="search-body">
+      <p class="visually-hidden" role="status" aria-live="polite" data-search-status></p>
+      <div class="search-feedback" data-search-feedback hidden></div>
+      <ul
+        id="search-results-list"
+        class="search-results"
+        role="listbox"
+        aria-label="Search results"
+        data-search-results
+      ></ul>
+    </div>
+
+    <div class="search-footer" aria-hidden="true">
+      <span class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+      <span class="search-hint"><kbd>↵</kbd> Open</span>
+      <span class="search-hint"><kbd>Esc</kbd> Close</span>
+      <span class="search-hint search-hint-shortcut"><kbd data-search-mod>Ctrl</kbd><kbd>K</kbd> Toggle</span>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  import {
+    highlightSegments,
+    searchItems,
+    tokenizeQuery,
+    type SearchItem,
+  } from "../lib/search";
+
+  const dialog = document.querySelector<HTMLDialogElement>("[data-search-dialog]");
+  const input = dialog?.querySelector<HTMLInputElement>("[data-search-input]");
+  const resultsList = dialog?.querySelector<HTMLUListElement>("[data-search-results]");
+  const feedback = dialog?.querySelector<HTMLElement>("[data-search-feedback]");
+  const status = dialog?.querySelector<HTMLElement>("[data-search-status]");
+  const closeButton = dialog?.querySelector<HTMLButtonElement>("[data-search-close]");
+  const modKeyLabel = dialog?.querySelector<HTMLElement>("[data-search-mod]");
+  const triggers = document.querySelectorAll<HTMLButtonElement>("[data-search-trigger]");
+
+  if (dialog && input && resultsList && feedback && status) {
+    const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
+    if (modKeyLabel) {
+      modKeyLabel.textContent = isApple ? "⌘" : "Ctrl";
+    }
+    triggers.forEach((trigger) => {
+      trigger.setAttribute("title", isApple ? "Search (⌘K)" : "Search (Ctrl+K)");
+    });
+
+    let indexItems: SearchItem[] | null = null;
+    let indexPromise: Promise<SearchItem[]> | null = null;
+    let activeIndex = -1;
+    let renderedLinks: HTMLAnchorElement[] = [];
+    let lastFocused: HTMLElement | null = null;
+
+    function loadIndex(): Promise<SearchItem[]> {
+      if (indexItems) return Promise.resolve(indexItems);
+      if (indexPromise) return indexPromise;
+
+      indexPromise = fetch("/search-index.json")
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error(`Failed to load search index (${response.status})`);
+          }
+          return response.json() as Promise<SearchItem[]>;
+        })
+        .then((data) => {
+          indexItems = data;
+          return data;
+        })
+        .catch((error: unknown) => {
+          indexPromise = null;
+          throw error;
+        });
+
+      return indexPromise;
+    }
+
+    function appendHighlighted(target: HTMLElement, text: string, terms: string[]) {
+      const segments = highlightSegments(text, terms);
+      for (const segment of segments) {
+        if (segment.match) {
+          const mark = document.createElement("mark");
+          mark.textContent = segment.text;
+          target.append(mark);
+        } else {
+          target.append(document.createTextNode(segment.text));
+        }
+      }
+    }
+
+    function setActive(nextIndex: number, scroll = true) {
+      if (renderedLinks.length === 0) {
+        activeIndex = -1;
+        input!.removeAttribute("aria-activedescendant");
+        return;
+      }
+
+      const wrapped = ((nextIndex % renderedLinks.length) + renderedLinks.length) % renderedLinks.length;
+      activeIndex = wrapped;
+
+      renderedLinks.forEach((link, idx) => {
+        const option = link.closest('[role="option"]');
+        const isSelected = idx === wrapped;
+        option?.setAttribute("aria-selected", isSelected ? "true" : "false");
+        if (isSelected) {
+          link.setAttribute("data-active", "true");
+          if (option?.id) {
+            input!.setAttribute("aria-activedescendant", option.id);
+          }
+          if (scroll) {
+            option?.scrollIntoView({ block: "nearest" });
+          }
+        } else {
+          link.removeAttribute("data-active");
+        }
+      });
+    }
+
+    function showFeedback(message: string, retry = false) {
+      feedback!.textContent = "";
+      feedback!.hidden = false;
+      const text = document.createElement("span");
+      text.textContent = message;
+      feedback!.append(text);
+
+      if (retry) {
+        const retryButton = document.createElement("button");
+        retryButton.type = "button";
+        retryButton.className = "search-retry";
+        retryButton.textContent = "Retry";
+        retryButton.addEventListener("click", () => {
+          void ensureIndexAndRender();
+        });
+        feedback!.append(retryButton);
+      }
+    }
+
+    function hideFeedback() {
+      feedback!.hidden = true;
+      feedback!.textContent = "";
+    }
+
+    function createResultElement(
+      item: SearchItem,
+      snippet: string,
+      terms: string[],
+      index: number,
+    ): { li: HTMLLIElement; link: HTMLAnchorElement } {
+      const li = document.createElement("li");
+      li.className = "search-result-item";
+      li.id = `search-option-${index}`;
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", "false");
+
+      const link = document.createElement("a");
+      link.className = "search-result-link";
+      link.href = item.url;
+
+      const header = document.createElement("div");
+      header.className = "search-result-head";
+
+      const title = document.createElement("span");
+      title.className = "search-result-title";
+      appendHighlighted(title, item.title, terms);
+
+      const meta = document.createElement("span");
+      meta.className = "search-result-meta";
+      appendHighlighted(meta, item.meta, terms);
+
+      header.append(title, meta);
+      link.append(header);
+
+      if (snippet) {
+        const excerpt = document.createElement("p");
+        excerpt.className = "search-result-snippet";
+        appendHighlighted(excerpt, snippet, terms);
+        link.append(excerpt);
+      }
+
+      link.addEventListener("pointerenter", () => {
+        setActive(index, false);
+      });
+
+      link.addEventListener("click", () => {
+        const targetUrl = new URL(link.href, window.location.href);
+        if (
+          targetUrl.origin === window.location.origin &&
+          targetUrl.pathname === window.location.pathname &&
+          targetUrl.hash
+        ) {
+          closeDialog(false);
+        }
+      });
+
+      li.append(link);
+      return { li, link };
+    }
+
+    function renderGroupLabel(text: string): HTMLLIElement {
+      const heading = document.createElement("li");
+      heading.className = "search-group-label";
+      heading.setAttribute("role", "presentation");
+      heading.textContent = text;
+      return heading;
+    }
+
+    function render() {
+      if (!indexItems) return;
+
+      const query = input!.value;
+      const trimmed = query.trim();
+      resultsList!.textContent = "";
+      renderedLinks = [];
+
+      if (!trimmed) {
+        hideFeedback();
+        const recentPosts = indexItems.filter((item) => item.kind === "post").slice(0, 4);
+        const topics = indexItems.filter((item) => item.kind === "topic");
+
+        let optionIndex = 0;
+
+        if (recentPosts.length > 0) {
+          resultsList!.append(renderGroupLabel("Writings"));
+          for (const item of recentPosts) {
+            const { li, link } = createResultElement(item, item.excerpt, [], optionIndex++);
+            resultsList!.append(li);
+            renderedLinks.push(link);
+          }
+        }
+
+        if (topics.length > 0) {
+          resultsList!.append(renderGroupLabel("Topics"));
+          for (const item of topics) {
+            const { li, link } = createResultElement(item, "", [], optionIndex++);
+            resultsList!.append(li);
+            renderedLinks.push(link);
+          }
+        }
+
+        status!.textContent = "Showing quick links";
+        setActive(renderedLinks.length > 0 ? 0 : -1, false);
+        return;
+      }
+
+      const terms = tokenizeQuery(trimmed);
+      const matches = searchItems(indexItems, trimmed, 14);
+
+      if (matches.length === 0) {
+        showFeedback(`No matches for “${trimmed}”.`);
+        status!.textContent = `No matches for ${trimmed}`;
+        setActive(-1, false);
+        return;
+      }
+
+      hideFeedback();
+      matches.forEach((result, idx) => {
+        const { li, link } = createResultElement(result.item, result.snippet, terms, idx);
+        resultsList!.append(li);
+        renderedLinks.push(link);
+      });
+
+      status!.textContent = `${matches.length} ${matches.length === 1 ? "result" : "results"} for ${trimmed}`;
+      setActive(0, false);
+    }
+
+    async function ensureIndexAndRender() {
+      if (indexItems) {
+        render();
+        return;
+      }
+
+      resultsList!.textContent = "";
+      renderedLinks = [];
+      showFeedback("Loading index…");
+      status!.textContent = "Loading search index";
+
+      try {
+        await loadIndex();
+        if (dialog!.open) {
+          render();
+        }
+      } catch {
+        if (dialog!.open) {
+          showFeedback("Couldn’t load the search index.", true);
+          status!.textContent = "Failed to load search index";
+        }
+      }
+    }
+
+    function openDialog() {
+      if (dialog!.open) return;
+      lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      dialog!.showModal();
+      input!.focus();
+      input!.select();
+      void ensureIndexAndRender();
+    }
+
+    function closeDialog(restoreFocus = true) {
+      if (!dialog!.open) return;
+      dialog!.close();
+      if (restoreFocus && lastFocused?.isConnected) {
+        lastFocused.focus();
+      }
+      lastFocused = null;
+    }
+
+    triggers.forEach((trigger) => {
+      trigger.addEventListener("click", openDialog);
+      trigger.addEventListener("pointerenter", () => void loadIndex().catch(() => {}), {
+        once: true,
+      });
+      trigger.addEventListener("focus", () => void loadIndex().catch(() => {}), {
+        once: true,
+      });
+    });
+
+    closeButton?.addEventListener("click", () => closeDialog(true));
+
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) {
+        closeDialog(true);
+      }
+    });
+
+    dialog.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      closeDialog(true);
+    });
+
+    dialog.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        closeDialog(true);
+        return;
+      }
+
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        setActive(activeIndex + 1);
+      } else if (event.key === "ArrowUp") {
+        event.preventDefault();
+        setActive(activeIndex - 1);
+      } else if (event.key === "Enter" && event.target === input && activeIndex >= 0) {
+        const target = renderedLinks[activeIndex];
+        if (target) {
+          event.preventDefault();
+          target.click();
+        }
+      }
+    });
+
+    input.addEventListener("input", () => {
+      if (indexItems) {
+        render();
+      } else {
+        void ensureIndexAndRender();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const key = event.key.toLowerCase();
+
+      if ((event.metaKey || event.ctrlKey) && !event.altKey && !event.shiftKey && key === "k") {
+        event.preventDefault();
+        if (dialog.open) {
+          closeDialog(true);
+        } else {
+          openDialog();
+        }
+        return;
+      }
+
+      if (event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey && !dialog.open) {
+        const activeEl = document.activeElement;
+        const isEditable =
+          activeEl instanceof HTMLElement &&
+          Boolean(activeEl.closest("input,textarea,select,[contenteditable]"));
+        const otherDialogOpen = Boolean(document.querySelector("dialog[open], [data-book-sheet][open]"));
+        if (!isEditable && !otherDialogOpen) {
+          event.preventDefault();
+          openDialog();
+        }
+      }
+    });
+  }
+</script>

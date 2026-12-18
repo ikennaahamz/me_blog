@@ -722,6 +722,7 @@ const tapeCopies =
 
     function onKeyDown(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector("[data-search-dialog][open]")) return;
       if (state.open) {
         if (e.key === "Escape") {
           e.preventDefault();
