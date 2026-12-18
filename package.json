@@ -9,7 +9,9 @@
     "build": "astro check && astro build",
     "check": "astro check",
     "test": "node --test tests/*.test.mjs",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "vault:init": "node scripts/init-vault.mjs",
+    "vault:import": "node scripts/import-vault.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

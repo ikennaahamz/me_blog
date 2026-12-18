@@ -1,21 +1,112 @@
 # Google Play Books Inventory
 
-666 books from Google Play Books with genre and release year.
+736 books from Google Play Books with genre and release year.
 
 Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or first English translation where the original is older); a trailing `?` means the year could not be confirmed and should be verified.
 
 | Title | Author | Genre | Year |
 | --- | --- | --- | --- |
-| Jacques_Lacan_The_Basics_Calum_Neill_z_library_sk,_1lib_sk,_z.pdf | author not listed | Philosophy | 2023 |
+| Bibliophobia | Sarah Chihaya | Memoir & Essays | 2025 |
+| The End of Romance | Lily Meyer | Literary Fiction | 2026 |
+| The Benefactors: the moving and utterly enthralling debut novel about class, power and what being a parent means. | Wendy Erskine | Literary Fiction | 2025 |
+| Inference Engineering | Philip Kiely | Tech & Computing | 2026 |
+| Against Interpretation | Susan Sontag | Memoir & Essays | 1966 |
+| On the Reproduction of Capitalism | Louis Althusser | Philosophy | 1995 |
+| A Little Bit Bad | Cassandra Neyenesch | Literary Fiction | 2026 |
+| Wetlands | Charlotte Roche | Literary Fiction | 2008 |
+| Erasure | Everett, Percival | Literary Fiction | 2001 |
+| Stay, Illusion!: The Hamlet Doctrine | Simon Critchley and Jamieson Webster | Philosophy | 2013 |
+| Dept. of Speculation | Jenny Offill | Literary Fiction | 2014 |
+| The Land in Winter: Winner of the Walter Scott Prize for Historical Fiction | Andrew Miller | Literary Fiction | 2024 |
+| The Catch | Yrsa Daley-Ward | Literary Fiction | 2025? |
+| How to Blow Up a Pipeline | Andreas Malm | Politics & History | 2021 |
+| Theo of Golden | Allen Levi | Literary Fiction | 2024? |
+| Fooled by Randomness | Nassim Nicholas Taleb | Economics | 2001 |
+| Addiction by Design | Natasha Dow Schüll | Sociology & Culture | 2012 |
+| The Cultural Turn: Selected Writings on the Postmodern, 1983-1998 | Fredric Jameson | Philosophy | 1998 |
+| Postmodernism, Or, the Cultural Logic of Late Capitalism | Fredric Jameson | Philosophy | 1991 |
+| Passengers | Alexander Maksik | Literary Fiction | 2026 |
+| The Molecule of More | Daniel Z. Lieberman, MD, Michael E. Long | Psychology & Self-help | 2018 |
+| Like, Follow, Subscribe | Fortesa Latifi | Sociology & Culture | 2026 |
+| Casanova 20 | Davey Davis | Literary Fiction | 2025 |
+| Music Against the Night | Yiyun Li | Memoir & Essays | 2026 |
+| Thinking in Bets | Annie Duke | Psychology & Self-help | 2018 |
+| Fortune's Formula | William Poundstone | Economics | 2005 |
+| The Biggest Bluff: How I Learned to Pay Attention, Master Myself, and Win | Maria Konnikova | Psychology & Self-help | 2020 |
+| Etna | Paul Yoon | Literary Fiction | 2026 |
+| Hyperscale | Paris Marx | Tech & Computing | 2026 |
+| Butter | Asako Yuzuki | Literary Fiction | 2017 |
+| Ten Lives | Mona Chalabi | Sociology & Culture | 2026 |
+| Taipei Story (Deluxe Limited Edition) | Kuang,R. F. | Literary Fiction | 2025? |
 | Hunchback | Ichikawa, Saou | Literary Fiction | 2023 |
+| What IS Sex? | Zupancic, Alenka; Stockholm Inst Of Transition Staff; | Philosophy | 2017 |
+| The Righteous Mind: Why Good People Are Divided by Politics and Religion | Jonathan Haidt | Psychology & Self-help | 2012 |
+| Beginning Middle End | Valeria Luiselli | Memoir & Essays | 2026 |
+| The Copywriter | Daniel Poppick | Literary Fiction | 2026 |
+| The Hill | Harriet Clark | Literary Fiction | 2025? |
+| A Tender Age | Chang-rae Lee | Literary Fiction | 2026 |
+| Web Development with Node and Express, 2nd Edition | Ethan Brown | Tech & Computing | 2019 |
+| Jacques_Lacan_The_Basics_Calum_Neill_z_library_sk,_1lib_sk,_z.pdf | author not listed | Philosophy | 2023 |
+| Manufacturing Consent | Edward S. Herman | Politics & History | 1988 |
+| Memoirs of a Geisha: A Novel | Arthur Golden | Literary Fiction | 1997 |
+| Practical SQL, 2nd Edition | Anthony DeBarros | Tech & Computing | 2022 |
+| In the Swarm Digital Prospects (Byung... (Z-Library).pdf | author not listed | Philosophy | 2018 |
+| The Ruin of Kasch | Roberto Calasso | Philosophy | 1983 |
+| Hands-On Machine Learning with Scikit-Learn and PyTorch | Aurélien Géron | Tech & Computing | 2026 |
+| Rethinking Japanese Feminisms | Julia C. Bullock, Ayako Kano, and James Welker | Sociology & Culture | 2017 |
+| Well-Being and Mental Health in the Gig Economy | Sally-Anne Gross, George Musgrave, and Laima Janciute | Sociology & Culture | 2018 |
+| Achieving Viability for Public Service Media in Challenging Settings | James Deane, Pierre François Docquir, Winston Mano, Tarik Sabry, and Naomi Sakr | Sociology & Culture | 2020 |
+| Appearance, Discrimination and the Media | Diana Garrisi, Laima Janciute, and Jacob Johanssen | Sociology & Culture | 2018 |
+| Artificial Intelligence and the Internet of Things | Mercedes Bunz and Laima Janciute | Tech & Computing | 2018 |
+| The Online Advertising Tax as the Foundation of a Public Service Internet | Christian Fuchs | Politics & History | 2018 |
+| Gender Differences in Computer and Information Literacy | Eveline Gebhardt, Sue Thomson, John Ainley, and Kylie Hillman | Sociology & Culture | 2019 |
+| The History of Japanese Economic Development | Kenichi Ohno | Economics | 2017 |
+| Infrastructures of Reality: Metaverse Stories, Spaces, Bodies | Chris Hesselbein and Paolo Bory | Sociology & Culture | 2025 |
+| Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (for  ) | Aurélien Géron | Tech & Computing | 2017 |
+| Disavowal (Theory Redux) | Alenka Zupančič | Philosophy | 2024 |
+| The Propaganda Model Today | Joan Pedro-Carañana, Daniel Broudy, and Jeffery Klaehn | Politics & History | 2018 |
+| The Big Data Agenda | Annika Richterich | Tech & Computing | 2018 |
+| The Commons | Vangelis Papadimitropoulos | Economics | 2020 |
+| The Asymmetric Nature of Time | Vincent Grandjean | Philosophy | 2022 |
+| Reduction | Alexander Hieke and Hannes Leitgeb | Philosophy | 2009 |
+| The Necessary Structure of the All-pervading Aether | Peter Forrest | Philosophy | 2012 |
+| Consciousness and Subjectivity | Sofia Miguens and Gerhard Preyer | Philosophy | 2012 |
+| The Problem of Relativism in the Sociology of (Scientific) Knowledge | Richard Schantz and Markus Seidel | Philosophy | 2011 |
+| Understanding Perspectivism | Michela Massimi and Casey D. McCoy | Philosophy | 2019 |
+| Knowledge from a Human Point of View | Ana-Maria Crețu and Michela Massimi | Philosophy | 2019 |
+| Digital Platforms and Algorithmic Subjectivities | Emiliana Armano, Marco Briziarelli, and Elisabetta Risi | Sociology & Culture | 2022 |
+| Paradoxes of Digital Disengagement | Adi Kuntsman and Esperanza Miyake | Sociology & Culture | 2022 |
+| The Society of the Selfie | Jeremiah Morelock and Felipe Ziotti Narita | Sociology & Culture | 2021 |
+| AI for Everyone? | Pieter Verdegem | Tech & Computing | 2021 |
+| The Fight Against Platform Capitalism | Jamie Woodcock | Politics & History | 2021 |
+| Intellectual Commons and the Law | Antonios Broumas | Politics & History | 2020 |
+| Marx and Digital Machines | Mike Healy | Philosophy | 2020 |
+| The Internet Myth | Paolo Bory | Sociology & Culture | 2020 |
+| Incorporating the Digital Commons | Benjamin J. Birkinbine | Tech & Computing | 2020 |
+| The Condition of Digitality | Robert Hassan | Philosophy | 2020 |
+| Cultural Crowdfunding | Vincent Rouzé | Sociology & Culture | 2019 |
+| Peer to Peer | Michel Bauwens, Vasilis Kostakis, and Alex Pazaitis | Economics | 2019 |
+| Critical Theory and Authoritarian Populism | Jeremiah Morelock | Politics & History | 2018 |
+| Algorithms and the End of Politics | Scott Timcke | Politics & History | 2021 |
+| Capital, State, Empire | Scott Timcke | Politics & History | 2017 |
+| The Spectacle 2.0 | Marco Briziarelli and Emiliana Armano | Sociology & Culture | 2017 |
+| Politicizing Digital Space | Trevor Garrison Smith | Politics & History | 2017 |
+| Bubbles and Machines | Micky Lee | Economics | 2019 |
+| Social Capital Online | Kane X. Faucher | Sociology & Culture | 2018 |
+| Knowledge in the Age of Digital Capitalism | Mariano Zukerfeld | Economics | 2017 |
+| Communication and Capitalism | Christian Fuchs | Sociology & Culture | 2020 |
+| The Capitalist Unconscious | Samo Tomsic | Philosophy | 2015 |
+| The Science of Storytelling | Will Storr | Psychology & Self-help | 2019 |
+| Guns, germs, and steel: the fates of human societies | Jared M. Diamond | Politics & History | 1997 |
+| Python Data Science Handbook (for Ana Barrios) | Jake VanderPlas | Tech & Computing | 2016 |
+| The Odd One In: On Comedy | Alenka Zupančič | Philosophy | 2008 |
+| Ethics of the Real: Kant, Lacan | Alenka Zupančič | Philosophy | 2000 |
+| Blue Ruin | Hari Kunzru | Literary Fiction | 2024 |
 | Inclusive Components | Heydon Pickering | Tech & Computing | 2019 |
 | Form Design Patterns | Silver, Adam | Tech & Computing | 2018 |
 | 387b47f0673441e9cb40e35363b49627 | Unknown | Science & Reference | Unknown |
-| Guns, Germs and Steel | Diamond, Jared | Politics & History | 1997 |
 | Guilty Pleasure | Patricia Nilsson | Sociology & Culture | 2026 |
 | Fluent Web Development | Stefan Baumgartner | Tech & Computing | 2026 |
-| In the Swarm Digital Prospects (Byung... (Z-Library).pdf | author not listed | Philosophy | 2018 |
-| Hyperscale | Paris Marx | Tech & Computing | 2026 |
 | The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence | Sebastian Mallaby; | Tech & Computing | 2025? |
 | Plant Lady | Minyoung Kang | Literary Fiction | 2025? |
 | A Life’s Work: On Becoming a Mother | Rachel Cusk | Memoir & Essays | 2001 |
@@ -26,18 +117,16 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Mr Salary | Sally Rooney | Literary Fiction | 2016 |
 | Artificial Intelligence (Melanie Mitc_. (Z-Library).pdf | author not listed | Tech & Computing | 2019 |
 | Foster | Claire Keegan | Literary Fiction | 2010 |
-| The Ruin of Kasch | Roberto Calasso | Philosophy | 1983 |
 | Capitalist Realism: Is there no alternative? (Zero Books) | Mark Fisher | Philosophy | 2009 |
 | Capitalism and Desire: The Psychic Cost of Free Markets | McGowan, Todd | Philosophy | 2016 |
 | AI-Assisted Programming | Tom Taulli | Tech & Computing | 2024 |
 | The Culture of Narcissism | Christopher Lasch | Sociology & Culture | 1979 |
-| The New Spirit of Capitalism | Luc Boltanski,Eve Chiapello | Sociology & Culture | 1999 |
-| The Capitalist Unconscious | Samo Tomsic | Philosophy | 2015 |
 | Political Freud | Eli Zaretsky | Politics & History | 2015 |
 | Daddy Issues: A Memoir | Sofia Franklyn | Memoir & Essays | 2026 |
 | The Sane Society | Erich Fromm | Psychology & Self-help | 1955 |
-| How Africa Works | Joe Studwell | Economics | 2026 |
+| The New Spirit Of Capitalism | Luc Boltanski | Sociology & Culture | 1999 |
 | AI Systems Performance Engineering | Chris Fregly | Tech & Computing | 2025 |
+| How Africa Works | Joe Studwell | Economics | 2026 |
 | 1873 | Liaquat Ahamed; | Economics | 2026 |
 | Metaphysics: A Very Short Introduction | Stephen Mumford | Philosophy | 2012 |
 | Money to Burn | William D. Cohan | Business & Marketing | 2026 |
@@ -48,7 +137,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Rise and Fall of the Artificial State | Jill Lepore | Politics & History | 2026 |
 | Blood Will Flow: The murderous business of oil and gas | Alex Perry | Politics & History | 2026 |
 | The God of Small Things | Arundhati Roy | Literary Fiction | 1997 |
-| Taipei Story (Deluxe Limited Edition) | Kuang,R. F. | Literary Fiction | 2025? |
 | Glorious Exploits | Ferdia Lennon | Literary Fiction | 2024 |
 | Sunrise on the Reaping | Suzanne Collins | Sci-Fi, Fantasy & Horror | 2025 |
 | Men Like Ours | Bindu Bansinath | Literary Fiction | 2026 |
@@ -77,7 +165,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | 1929 | Andrew Ross Sorkin | Economics | 2025? |
 | The Everywhere Millionaire | Owen Zidar | Economics | 2025? |
 | The End of the World is Just the Beginning | Peter Zeihan | Economics | 2022 |
-| Inference Engineering | Philip Kiely | Tech & Computing | 2026 |
 | Wimmy Road Boyz | Sufiyaan Salam | Literary Fiction | 2026 |
 | Ficciones | Jorge Luis Borges | Literary Fiction | 1944 |
 | The Year of Dreaming Dangerously | Slavoj Zizek | Philosophy | 2012 |
@@ -96,7 +183,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | From Third World to First The Singapore Story: 1965–2000 | Lee Kuan Yew | Politics & History | 2000 |
 | Reshuffle: Who wins when AI restacks the knowledge economy | Sangeet Paul Choudary | Tech & Computing | 2025? |
 | On Beauty | Zadie Smith | Literary Fiction | 2005 |
-| The Hill | Harriet Clark | Literary Fiction | 2025? |
 | Trauma Industrial Complex | Darren McGarvey | Sociology & Culture | 2025? |
 | The Volatility Machine: Emerging Economics and the Threat of Financial Collapse | Michael Pettis | Economics | 2001 |
 | The End of Everything | M. John Harrison | Sci-Fi, Fantasy & Horror | 2025? |
@@ -127,7 +213,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Principles for Dealing With the Changing World Ordee | Ray Dalio | Economics | 2021 |
 | The Power of Geography | Tim Marshall | Politics & History | 2021 |
 | World Order: Reflections on the Character of Nations and the Course of History | Henry Kissinger | Politics & History | 2014 |
-| The Righteous Mind: Why Good People Are Divided by Politics and Religion | Jonathan Haidt | Psychology & Self-help | 2012 |
 | Cyberselfish | Paulina Borsook | Tech & Computing | 2000 |
 | Motivation and Personality | Abraham Harold Maslow | Psychology & Self-help | 1954 |
 | East of Eden | John Steinbeck | Literary Fiction | 1952 |
@@ -137,7 +222,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Ply | Hernan Diaz | Literary Fiction | 2025? |
 | So Old, So Young | Grant Ginder | Literary Fiction | 2025? |
 | The Coddling of the American Mind | Greg Lukianoff | Psychology & Self-help | 2018 |
-| Dept. of Speculation | Jenny Offill | Literary Fiction | 2014 |
 | The Kings of Cool: A Prequel to Savages | Don Winslow | Crime & Thriller | 2012 |
 | Contrapposto | Dave Eggers | Literary Fiction | 2025? |
 | Savages: A Novel | Don Winslow | Crime & Thriller | 2010 |
@@ -207,7 +291,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Parade | Rachel Cusk | Literary Fiction | 2024 |
 | Kudos | Rachel Cusk | Literary Fiction | 2018 |
 | The Reactionary Mind: Conservatism From Edmund Burke to Donald Trump | Corey Robin | Politics & History | 2011 |
-| Bibliophobia | Sarah Chihaya | Memoir & Essays | 2025 |
 | The Person and the Situation | Gladwell, Malcolm, Nisbett, Richard, Ross, Lee | Psychology & Self-help | 1991 |
 | Strangers To Ourselves | Rachel Aviv | Memoir & Essays | 2022 |
 | Where Wizards Stay Up Late: The Origins of the Internet | Katie Hafner | Tech & Computing | 1996 |
@@ -248,7 +331,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Bee Sting: a Novel | Paul Murray | Literary Fiction | 2023 |
 | Superagency | Reid Hoffman | Tech & Computing | 2025 |
 | Fanged Noumena: Collected Writings 1987 - 2007 | Nick Land | Philosophy | 2011 |
-| Python Data Science Handbook | Jake VanderPlas | Tech & Computing | 2016 |
 | Project Maven: A Marine Colonel, His Team, and the Dawn of AI Warfare | Katrina Manson | Politics & History | 2025? |
 | Days of Love and Rage: A Story of Ordinary People Forging a Revolution | Anand Gopal | Politics & History | 2025? |
 | Dangerous, Dirty, Violent, and Young | Zayd Ayers Dohrn | Politics & History | 2025? |
@@ -294,7 +376,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Gilles Deleuze | Stivale, Charles J.; | Philosophy | 1998 |
 | Average at Best | Astrid Jorgensen | Literary Fiction | 2025? |
 | Sula | Toni Morrison | Literary Fiction | 1973 |
-| Theo of Golden | Allen Levi | Literary Fiction | 2024? |
 | Technopoly | Neil Postman | Tech & Computing | 1992 |
 | Tender Is the Flesh | Agustina Bazterrica | Sci-Fi, Fantasy & Horror | 2017 |
 | She Who Remains | Rene Karabash | Literary Fiction | 2025? |
@@ -308,9 +389,7 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Remains of the Day | Kazuo Ishiguro | Literary Fiction | 1989 |
 | Heart the Lover | Lily King | Literary Fiction | 2025? |
 | The Odyssey | Homer | Literary Fiction | c. 700 BCE |
-| Stay, Illusion!: The Hamlet Doctrine | Simon Critchley and Jamieson Webster | Philosophy | 2013 |
 | The Hamlet Doctrine: Knowing Too Much, Doing Nothing | Simon Critchley | Philosophy | 2013 |
-| Fooled by Randomness | Nassim Nicholas Taleb | Economics | 2001 |
 | Capital in the Twenty-First Century | Thomas Piketty | Economics | 2013 |
 | Kin | Tayari Jones | Literary Fiction | 2025? |
 | People Who Live Alone Talk Too Much | Sofi Stambo | Memoir & Essays | 2025? |
@@ -348,7 +427,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Correspondent | Virginia Evans | Literary Fiction | 2025 |
 | This Story Might Save Your Life | Tiffany Crum | Literary Fiction | 2025? |
 | Dominion | Addie E. Citchens | Literary Fiction | 2025? |
-| The Benefactors: the moving and utterly enthralling debut novel about class, power and what being a parent means. | Wendy Erskine | Literary Fiction | 2025 |
 | A Beast Slinks Towards Beijing | Alice Evelyn Yang | Literary Fiction | 2025? |
 | Moderation: 'If you liked Tomorrow, and Tomorrow, and Tomorrow you'll like this' PANDORA SYKES | Elaine Castillo | Literary Fiction | 2025 |
 | Kingfisher | Rozie Kelly | Literary Fiction | 2025? |
@@ -419,7 +497,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Evolution of Cooperation | Robert Axelrod | Sociology & Culture | 1984 |
 | Call Them by Their True Names | Rebecca Solnit | Memoir & Essays | 2018 |
 | The Strategy of Conflict | Thomas C. Schelling | Politics & History | 1960 |
-| Web Scraping with Python | Ryan Mitchell | Tech & Computing | 2015 |
 | The Gulag Archipelago | Alexander Solzhenitsyn | Politics & History | 1973 |
 | Flesh | David Szalay | Literary Fiction | 2025 |
 | The New China Playbook | Keyu Jin | Economics | 2023 |
@@ -433,11 +510,11 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | First Time Caller | B. K. Borison | Romance | 2025? |
 | Just Kids | Patti Smith | Memoir & Essays | 2010 |
 | Sex and Rage | Eve Babitz | Literary Fiction | 1979 |
+| Web Scraping with Python | Ryan Mitchell | Tech & Computing | 2015 |
 | Nietzsche: A Very Short Introduction | Michael Tanner | Philosophy | 2000 |
 | Careless People | Sarah Wynn-Williams | Tech & Computing | 2025 |
 | The Society of the Spectacle | Debord, Guy | Philosophy | 1967 |
 | Georges Bataille | Hewson, Mark; Coelen, Marcus; | Philosophy | 1998? |
-| The Science of Storytelling | Will Storr | Psychology & Self-help | 2019 |
 | A Story is a Deal: How to use the science of storytelling to lead, motivate and persuade | Storr, Will | Business & Marketing | 2025 |
 | Simulacra and Simulation - Jean Baudrillard | Jean Baudlrillard | Philosophy | 1981 |
 | The Dream Hotel | Laila Lalami | Literary Fiction | 2025 |
@@ -467,7 +544,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Badass Habits: Cultivate the Awareness, Boundaries, and Daily Upgrades You Need to Make Them Stick | Jen Sincero | Psychology & Self-help | 2020 |
 | The Politics of Friendship | Jacques Derrida | Philosophy | 1994 |
 | Make Epic Money | Ankur Warikoo | Business & Marketing | 2024 |
-| Philosopher of the Heart | Clare Carlisle | Philosophy | 2019 |
 | Organized Mind : Thinking Straight in the Age of Information Overload (9780698157224) | Levitin, Daniel J. | Psychology & Self-help | 2014 |
 | Never Split the Difference: Negotiating As If Your Life Depended On It | Voss, Chris | Business & Marketing | 2016 |
 | Writing to Learn | William Zinsser | Memoir & Essays | 1988 |
@@ -488,7 +564,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Men Who Hate Women | Laura Bates | Sociology & Culture | 2020 |
 | Small Worlds | Caleb Azumah Nelson | Literary Fiction | 2023 |
 | On The Road | Jack Kerouac | Literary Fiction | 1957 |
-| The Book of Goose | Yiyun Li | Literary Fiction | 2022 |
 | A Thousand Ships | Natalie Haynes | Literary Fiction | 2019 |
 | Nightcrawling | Leila Mottley | Literary Fiction | 2022 |
 | Statistics in Plain English | Urdan, Timothy C.; | Science & Reference | 2001 |
@@ -497,7 +572,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Boy Who Was Raised as a Dog | Bruce D. Perry | Psychology & Self-help | 2006 |
 | Grips of Grief | AYO DEFORGE | Memoir & Essays | 2025? |
 | Greta & Valdin | Rebecca K Reilly | Literary Fiction | 2021 |
-| Butter | Asako Yuzuki | Literary Fiction | 2017 |
 | The Hunger Games | Suzanne Collins | Sci-Fi, Fantasy & Horror | 2008 |
 | Things We Say in the Dark | Kirsty Logan | Sci-Fi, Fantasy & Horror | 2019 |
 | Hunger Games 2 - Catching Fire | Suzanne Collins | Sci-Fi, Fantasy & Horror | 2009 |
@@ -506,11 +580,9 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | The Best American Short Stories 2023 | Min Jin Lee | Literary Fiction | 2023 |
 | Kiss of the Spider Woman | Manuel Puig | Literary Fiction | 1976 |
 | Out There Screaming | Jordan Peele | Sci-Fi, Fantasy & Horror | 2023 |
-| Why Love Hurts: A Sociological Explanation | Eva Illouz | Sociology & Culture | 2012 |
 | The Best American Mystery and Suspense 2023 | Lisa Unger | Crime & Thriller | 2023 |
 | Happy Hour | Marlowe Granados | Literary Fiction | 2020 |
 | The Best American Essays 2023 | Vivian Gornick | Memoir & Essays | 2023 |
-| Piranesi | Susanna Clarke | Sci-Fi, Fantasy & Horror | 2020 |
 | The Best American Science and Nature Writing 2023 | Carl Zimmer | Science & Reference | 2023 |
 | Influence | Cialdini, Robert B. | Business & Marketing | 1984 |
 | Hamnet | Maggie O'Farrell | Literary Fiction | 2020 |
@@ -554,6 +626,7 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Feeding the Monster | Anna Bogutskaya | Sociology & Culture | 2025 |
 | Things That Disappear: Reflections and Memories | Jenny Erpenbeck | Literary Fiction | 2025? |
 | Uncommon Sense Teaching | Barbara Oakley, PhD | Psychology & Self-help | 2021 |
+| The Book of Goose | Yiyun Li | Literary Fiction | 2022 |
 | Stag Dance | Torrey Peters | Literary Fiction | 2025 |
 | Minor Black Figures | Brandon Taylor | Literary Fiction | 2025? |
 | The Will to Change: Men, Masculinity, and Love | hooks, bell | Sociology & Culture | 2004 |
@@ -572,11 +645,11 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | You Are Not Special | David McCullough, Jr. | Psychology & Self-help | 2014 |
 | Deep Cuts | Holly Brickley | Literary Fiction | 2025 |
 | Philosophy | Richard H. Popkin and Avrum Stroll | Philosophy | 1972 |
+| Why Love Hurts: A Sociological Explanation | Eva Illouz | Sociology & Culture | 2012 |
 | The Life of the Mind | Hannah Arendt | Philosophy | 1978 |
 | On Violence | Hannah Arendt | Politics & History | 1970 |
 | On Photography | Susan Sontag | Memoir & Essays | 1977 |
 | On Women | Susan Sontag | Memoir & Essays | 2023 |
-| Against Interpretation | Susan Sontag | Memoir & Essays | 1966 |
 | The Second Coming | Carter Sherman | Sociology & Culture | 2025? |
 | Gilded Rage: Elon Musk and the Radicalization of Silicon Valley | Jacob Silverman | Tech & Computing | 2025? |
 | Cursed Daughters | Oyinkan Braithwaite | Literary Fiction | 2025? |
@@ -612,25 +685,24 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | At the Existentialist Café | Sarah Bakewell | Philosophy | 2016 |
 | The Loneliness of Sonia and Sunny | Kiran Desai | Literary Fiction | 2025 |
 | The Rest of Our Lives | Benjamin Markovits | Literary Fiction | 2025? |
-| The Land in Winter: Winner of the Walter Scott Prize for Historical Fiction | Andrew Miller | Literary Fiction | 2024 |
 | Acts of Service | Lillian Fishman | Literary Fiction | 2022 |
 | The Poppy War Trilogy - The Complete Omnibus | R. F. Kuang | Sci-Fi, Fantasy & Horror | 2024? |
 | Before the Coffee Gets Cold | author not listed | Sci-Fi, Fantasy & Horror | 2015 |
 | The South | Tash Aw | Literary Fiction | 2025 |
-| The Catch | Yrsa Daley-Ward | Literary Fiction | 2025? |
 | Katabasis - R F Kuang | Kuang,R. F. | Sci-Fi, Fantasy & Horror | 2025 |
+| Piranesi | Susanna Clarke | Sci-Fi, Fantasy & Horror | 2020 |
 | Tropic of Cancer (Henry Miller) (Z-Library).pdf | author not listed | Literary Fiction | 1934 |
 | A Court of Thorns and Roses | Sarah J. Maas | Sci-Fi, Fantasy & Horror | 2015 |
 | The Value of Others: Understanding the Economic Model of Relationships to Get (and Keep) More of What You Want in the Sexual Marketplace | Taraban, Orion | Psychology & Self-help | 2024 |
 | The Social Skills Guidebook (Chris MacLeod) (Z-Library).pdf | author not listed | Psychology & Self-help | 2016 |
 | The Inheritance of Loss | Kiran Desai | Literary Fiction | 2006 |
 | Aflame | Pico Iyer | Memoir & Essays | 2025 |
-| Manufacturing Consent | Edward S. Herman | Politics & History | 1988 |
 | The Survivors Club | Lisa Gardner | Crime & Thriller | 2002 |
 | Soren Kierkegaard: A Selection of Writings From Fear and Trembling, Either Or, and the Present Moment | Søren Kierkegaard | Philosophy | 1995? |
 | The Nature of Code (for Raymond Rhine) | Daniel Shiffman | Tech & Computing | 2012 |
 | Node.js Design Patterns | Mario Casciaro & Luciano Mammino | Tech & Computing | 2014 |
 | Stages on Life’s Way | Søren Kierkegaard | Philosophy | 1845 |
+| Philosopher of the Heart | Clare Carlisle | Philosophy | 2019 |
 | Our Evenings | Alan Hollinghurst | Literary Fiction | 2024 |
 | One Boat | Jonathan Buckley | Literary Fiction | 2025? |
 | Not Quite Dead Yet | Holly Jackson | Crime & Thriller | 2025 |
@@ -641,7 +713,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | Infocracy | Byung-Chul Han | Philosophy | 2021 |
 | Topology of Violence | Han, Byung-Chul; DeMarco, Amanda; | Philosophy | 2018? |
 | Lady Chatterley's Lover | David Herbert Lawrence | Literary Fiction | 1928 |
-| Wetlands | Charlotte Roche | Literary Fiction | 2008 |
 | The Portrait of a Lady | Henry James | Literary Fiction | 1881 |
 | The Naked Roommate | Harlan Cohen | Science & Reference | 2004 |
 | The Odyssey | Homer | Literary Fiction | c. 700 BCE |
@@ -659,7 +730,6 @@ Genres use a broad 13-bucket scheme. "Year" is the year of first publication (or
 | How to Read a Book | Doren, Charles Van;Mortimer J. Adler | Science & Reference | 1940 |
 | How to Learn Almost Anything in 48 Hours | Tansel Ali | Psychology & Self-help | 2016 |
 | Hooked | Nir Eyal | Business & Marketing | 2014 |
-| How to Blow Up a Pipeline | Andreas Malm | Politics & History | 2021 |
 | Hook Point: How to Stand Out in a 3-Second World | Brendan Kane | Business & Marketing | 2020 |
 | Everyone In My Family Has Killed Someone | Benjamin Stevenson | Crime & Thriller | 2022 |
 | Demon Copperhead | Barbara Kingsolver | Literary Fiction | 2022 |
@@ -682,3 +752,4 @@ Literary Fiction · Sci-Fi, Fantasy & Horror · Crime & Thriller · Romance · P
 - Titles still ending in `.pdf` or `(Z-Library)` and the untitled hash upload (`387b47f0673441e9cb40e35363b49627`, year `Unknown`) are kept verbatim as they appear in Google Play Books.
 - "Red Rising" is attributed to David McCullough in the source; the well-known 2014 novel of that name is by Pierce Brown, so that row's genre and year may belong to a different book.
 - The two "Gilles Deleuze" entries (Colebrook, Stivale) are separate short studies, not duplicates of the primary texts.
+- Both copies of Homer's "The Odyssey" are intentionally retained; other duplicate entries (and "Americanah" / the Adichie three-book collection) are excluded.

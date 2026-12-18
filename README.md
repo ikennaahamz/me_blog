@@ -22,3 +22,22 @@ finished Markdown into the post collection and committing it.
 
 Pushes to `main` build and deploy the site to GitHub Pages through GitHub Actions. The custom domain
 is defined in `public/CNAME`.
+
+### Local Obsidian vault
+
+Initialize a local, gitignored Obsidian vault at `vault/`:
+
+```bash
+npm run vault:init
+```
+
+Preview and import ready posts and book notes (`publish: true` or placed in `vault/ready/posts/` or
+`vault/ready/books/`):
+
+```bash
+node scripts/import-vault.mjs --dry-run
+npm run vault:import
+```
+
+See [docs/vault-workflow.md](docs/vault-workflow.md) for folder layout, cover handling, and the
+agent publishing checklist (which stops after build and tests for review before `git push`).

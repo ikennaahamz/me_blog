@@ -16,7 +16,9 @@ is a genuine personal writing space, not a SaaS product.
 - **Styling:** Plain CSS
 - **Deployment:** GitHub Pages through GitHub Actions
 - **Content authoring:** Posts are drafted in Obsidian as Markdown first, then
-  copied or exported into `src/content/posts`. This is the canonical authoring
+  copied or exported into `src/content/posts`. A local gitignored `vault/`
+  workspace and importer (`npm run vault:init`, `npm run vault:import`) support
+  this workflow; see `docs/vault-workflow.md`. This is the canonical authoring
   workflow; do not introduce a separate rich-text editor unless explicitly asked.
 
 ## Repository Structure
