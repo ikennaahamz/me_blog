@@ -122,4 +122,19 @@ const shelf = prepared
       </div>
     </section>
   </div>
+
+  <script>
+    function openHashedBookNote() {
+      const hash = window.location.hash;
+      if (!hash.startsWith("#book-")) return;
+      const target = document.getElementById(hash.slice(1));
+      const details = target?.querySelector<HTMLDetailsElement>("details.book-details");
+      if (details) {
+        details.open = true;
+      }
+    }
+
+    openHashedBookNote();
+    window.addEventListener("hashchange", openHashedBookNote);
+  </script>
 </BaseLayout>
